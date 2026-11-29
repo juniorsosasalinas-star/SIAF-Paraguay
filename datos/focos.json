@@ -1,9 +1,9 @@
 {
-  "actualizado_utc": "2026-11-29T07:36:22.880637+00:00",
+  "actualizado_utc": "2026-11-29T17:55:42.779817+00:00",
   "area": "República del Paraguay",
   "filtro_geografico": "paraguay.geojson",
-  "total_consultado": 138,
-  "total_detecciones": 111,
+  "total_consultado": 155,
+  "total_detecciones": 117,
   "detecciones": [
     {
       "lat": -22.12139,
@@ -361,6 +361,46 @@
       "fecha": "2026-11-29",
       "hora_utc": "431",
       "frp": "2.35",
+      "confianza": "n",
+      "satelite": "N20",
+      "fuente": "VIIRS_NOAA20_NRT"
+    },
+    {
+      "lat": -20.96317,
+      "lon": -58.70958,
+      "fecha": "2026-11-29",
+      "hora_utc": "612",
+      "frp": "4.29",
+      "confianza": "n",
+      "satelite": "N20",
+      "fuente": "VIIRS_NOAA20_NRT"
+    },
+    {
+      "lat": -20.9626,
+      "lon": -58.71724,
+      "fecha": "2026-11-29",
+      "hora_utc": "612",
+      "frp": "2.9",
+      "confianza": "n",
+      "satelite": "N20",
+      "fuente": "VIIRS_NOAA20_NRT"
+    },
+    {
+      "lat": -20.95716,
+      "lon": -58.71531,
+      "fecha": "2026-11-29",
+      "hora_utc": "612",
+      "frp": "6.03",
+      "confianza": "n",
+      "satelite": "N20",
+      "fuente": "VIIRS_NOAA20_NRT"
+    },
+    {
+      "lat": -20.95535,
+      "lon": -58.71669,
+      "fecha": "2026-11-29",
+      "hora_utc": "612",
+      "frp": "2.9",
       "confianza": "n",
       "satelite": "N20",
       "fuente": "VIIRS_NOAA20_NRT"
@@ -1113,6 +1153,26 @@
       "frp": "16.5",
       "confianza": "80",
       "satelite": "Terra",
+      "fuente": "MODIS_NRT"
+    },
+    {
+      "lat": -20.90839,
+      "lon": -60.66215,
+      "fecha": "2026-11-29",
+      "hora_utc": "809",
+      "frp": "26.73",
+      "confianza": "72",
+      "satelite": "Aqua",
+      "fuente": "MODIS_NRT"
+    },
+    {
+      "lat": -20.90601,
+      "lon": -60.68399,
+      "fecha": "2026-11-29",
+      "hora_utc": "809",
+      "frp": "18.88",
+      "confianza": "58",
+      "satelite": "Aqua",
       "fuente": "MODIS_NRT"
     }
   ]
