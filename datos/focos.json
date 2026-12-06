@@ -1,10 +1,30 @@
 {
-  "actualizado_utc": "2026-12-06T07:41:57.094010+00:00",
+  "actualizado_utc": "2026-12-06T17:56:36.767522+00:00",
   "area": "República del Paraguay",
   "filtro_geografico": "paraguay.geojson",
-  "total_consultado": 10,
-  "total_detecciones": 7,
+  "total_consultado": 24,
+  "total_detecciones": 9,
   "detecciones": [
+    {
+      "lat": -22.52741,
+      "lon": -62.10188,
+      "fecha": "2026-12-06",
+      "hora_utc": "542",
+      "frp": "0.48",
+      "confianza": "n",
+      "satelite": "N20",
+      "fuente": "VIIRS_NOAA20_NRT"
+    },
+    {
+      "lat": -22.52371,
+      "lon": -62.10131,
+      "fecha": "2026-12-06",
+      "hora_utc": "542",
+      "frp": "0.48",
+      "confianza": "n",
+      "satelite": "N20",
+      "fuente": "VIIRS_NOAA20_NRT"
+    },
     {
       "lat": -26.48288,
       "lon": -55.88364,
