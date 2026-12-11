@@ -1,8 +1,259 @@
 {
-  "actualizado_utc": "2026-12-11T05:56:10.455464+00:00",
+  "actualizado_utc": "2026-12-11T23:39:21.068676+00:00",
   "area": "República del Paraguay",
   "filtro_geografico": "paraguay.geojson",
-  "total_consultado": 0,
-  "total_detecciones": 0,
-  "detecciones": []
+  "total_consultado": 26,
+  "total_detecciones": 25,
+  "detecciones": [
+    {
+      "lat": -19.64782,
+      "lon": -59.65511,
+      "fecha": "2026-12-11",
+      "hora_utc": "546",
+      "frp": "1.14",
+      "confianza": "n",
+      "satelite": "N20",
+      "fuente": "VIIRS_NOAA20_NRT"
+    },
+    {
+      "lat": -19.64327,
+      "lon": -59.65451,
+      "fecha": "2026-12-11",
+      "hora_utc": "546",
+      "frp": "1.14",
+      "confianza": "n",
+      "satelite": "N20",
+      "fuente": "VIIRS_NOAA20_NRT"
+    },
+    {
+      "lat": -22.68356,
+      "lon": -56.79406,
+      "fecha": "2026-12-11",
+      "hora_utc": "548",
+      "frp": "0.03",
+      "confianza": "n",
+      "satelite": "N20",
+      "fuente": "VIIRS_NOAA20_NRT"
+    },
+    {
+      "lat": -20.54636,
+      "lon": -60.32614,
+      "fecha": "2026-12-11",
+      "hora_utc": "1815",
+      "frp": "7.28",
+      "confianza": "n",
+      "satelite": "N20",
+      "fuente": "VIIRS_NOAA20_NRT"
+    },
+    {
+      "lat": -20.54537,
+      "lon": -60.32113,
+      "fecha": "2026-12-11",
+      "hora_utc": "1815",
+      "frp": "7.28",
+      "confianza": "n",
+      "satelite": "N20",
+      "fuente": "VIIRS_NOAA20_NRT"
+    },
+    {
+      "lat": -19.9224,
+      "lon": -60.55067,
+      "fecha": "2026-12-11",
+      "hora_utc": "1815",
+      "frp": "11.12",
+      "confianza": "n",
+      "satelite": "N20",
+      "fuente": "VIIRS_NOAA20_NRT"
+    },
+    {
+      "lat": -19.91882,
+      "lon": -60.55662,
+      "fecha": "2026-12-11",
+      "hora_utc": "1815",
+      "frp": "6.95",
+      "confianza": "n",
+      "satelite": "N20",
+      "fuente": "VIIRS_NOAA20_NRT"
+    },
+    {
+      "lat": -19.91327,
+      "lon": -60.55264,
+      "fecha": "2026-12-11",
+      "hora_utc": "1815",
+      "frp": "6.95",
+      "confianza": "n",
+      "satelite": "N20",
+      "fuente": "VIIRS_NOAA20_NRT"
+    },
+    {
+      "lat": -19.9087,
+      "lon": -60.55362,
+      "fecha": "2026-12-11",
+      "hora_utc": "1815",
+      "frp": "18.93",
+      "confianza": "n",
+      "satelite": "N20",
+      "fuente": "VIIRS_NOAA20_NRT"
+    },
+    {
+      "lat": -19.65343,
+      "lon": -59.65153,
+      "fecha": "2026-12-11",
+      "hora_utc": "1815",
+      "frp": "26.82",
+      "confianza": "n",
+      "satelite": "N20",
+      "fuente": "VIIRS_NOAA20_NRT"
+    },
+    {
+      "lat": -19.65227,
+      "lon": -59.64581,
+      "fecha": "2026-12-11",
+      "hora_utc": "1815",
+      "frp": "30.59",
+      "confianza": "n",
+      "satelite": "N20",
+      "fuente": "VIIRS_NOAA20_NRT"
+    },
+    {
+      "lat": -19.64857,
+      "lon": -59.6526,
+      "fecha": "2026-12-11",
+      "hora_utc": "1815",
+      "frp": "24.75",
+      "confianza": "n",
+      "satelite": "N20",
+      "fuente": "VIIRS_NOAA20_NRT"
+    },
+    {
+      "lat": -19.64741,
+      "lon": -59.64688,
+      "fecha": "2026-12-11",
+      "hora_utc": "1815",
+      "frp": "18.2",
+      "confianza": "n",
+      "satelite": "N20",
+      "fuente": "VIIRS_NOAA20_NRT"
+    },
+    {
+      "lat": -19.91904,
+      "lon": -60.55254,
+      "fecha": "2026-12-11",
+      "hora_utc": "450",
+      "frp": "4.25",
+      "confianza": "n",
+      "satelite": "N21",
+      "fuente": "VIIRS_NOAA21_NRT"
+    },
+    {
+      "lat": -19.91823,
+      "lon": -60.55672,
+      "fecha": "2026-12-11",
+      "hora_utc": "450",
+      "frp": "1.57",
+      "confianza": "n",
+      "satelite": "N21",
+      "fuente": "VIIRS_NOAA21_NRT"
+    },
+    {
+      "lat": -19.91742,
+      "lon": -60.56092,
+      "fecha": "2026-12-11",
+      "hora_utc": "450",
+      "frp": "1.57",
+      "confianza": "n",
+      "satelite": "N21",
+      "fuente": "VIIRS_NOAA21_NRT"
+    },
+    {
+      "lat": -19.64853,
+      "lon": -59.65511,
+      "fecha": "2026-12-11",
+      "hora_utc": "450",
+      "frp": "1.7",
+      "confianza": "n",
+      "satelite": "N21",
+      "fuente": "VIIRS_NOAA21_NRT"
+    },
+    {
+      "lat": -19.6445,
+      "lon": -59.65428,
+      "fecha": "2026-12-11",
+      "hora_utc": "450",
+      "frp": "1.7",
+      "confianza": "n",
+      "satelite": "N21",
+      "fuente": "VIIRS_NOAA21_NRT"
+    },
+    {
+      "lat": -20.72157,
+      "lon": -59.80824,
+      "fecha": "2026-12-11",
+      "hora_utc": "1719",
+      "frp": "24.89",
+      "confianza": "h",
+      "satelite": "N21",
+      "fuente": "VIIRS_NOAA21_NRT"
+    },
+    {
+      "lat": -19.92024,
+      "lon": -60.55105,
+      "fecha": "2026-12-11",
+      "hora_utc": "1719",
+      "frp": "13.8",
+      "confianza": "n",
+      "satelite": "N21",
+      "fuente": "VIIRS_NOAA21_NRT"
+    },
+    {
+      "lat": -19.90428,
+      "lon": -60.55322,
+      "fecha": "2026-12-11",
+      "hora_utc": "1719",
+      "frp": "17.31",
+      "confianza": "n",
+      "satelite": "N21",
+      "fuente": "VIIRS_NOAA21_NRT"
+    },
+    {
+      "lat": -19.81094,
+      "lon": -60.79992,
+      "fecha": "2026-12-11",
+      "hora_utc": "1719",
+      "frp": "5.17",
+      "confianza": "n",
+      "satelite": "N21",
+      "fuente": "VIIRS_NOAA21_NRT"
+    },
+    {
+      "lat": -19.64694,
+      "lon": -59.65424,
+      "fecha": "2026-12-11",
+      "hora_utc": "1719",
+      "frp": "15.69",
+      "confianza": "l",
+      "satelite": "N21",
+      "fuente": "VIIRS_NOAA21_NRT"
+    },
+    {
+      "lat": -19.64632,
+      "lon": -59.64942,
+      "fecha": "2026-12-11",
+      "hora_utc": "1719",
+      "frp": "21.51",
+      "confianza": "l",
+      "satelite": "N21",
+      "fuente": "VIIRS_NOAA21_NRT"
+    },
+    {
+      "lat": -20.69867,
+      "lon": -59.80591,
+      "fecha": "2026-12-11",
+      "hora_utc": "1940",
+      "frp": "17.97",
+      "confianza": "62",
+      "satelite": "Aqua",
+      "fuente": "MODIS_NRT"
+    }
+  ]
 }
