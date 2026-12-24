@@ -1,9 +1,9 @@
 {
-  "actualizado_utc": "2026-12-24T10:31:57.592577+00:00",
+  "actualizado_utc": "2026-12-24T18:50:30.866049+00:00",
   "area": "República del Paraguay",
   "filtro_geografico": "paraguay.geojson",
-  "total_consultado": 118,
-  "total_detecciones": 48,
+  "total_consultado": 126,
+  "total_detecciones": 54,
   "detecciones": [
     {
       "lat": -20.3015,
@@ -471,6 +471,66 @@
       "fecha": "2026-12-24",
       "hora_utc": "546",
       "frp": "1.79",
+      "confianza": "n",
+      "satelite": "N21",
+      "fuente": "VIIRS_NOAA21_NRT"
+    },
+    {
+      "lat": -23.13889,
+      "lon": -56.3207,
+      "fecha": "2026-12-24",
+      "hora_utc": "1634",
+      "frp": "8.64",
+      "confianza": "n",
+      "satelite": "N21",
+      "fuente": "VIIRS_NOAA21_NRT"
+    },
+    {
+      "lat": -23.07491,
+      "lon": -56.03079,
+      "fecha": "2026-12-24",
+      "hora_utc": "1634",
+      "frp": "12.76",
+      "confianza": "n",
+      "satelite": "N21",
+      "fuente": "VIIRS_NOAA21_NRT"
+    },
+    {
+      "lat": -23.07248,
+      "lon": -56.03538,
+      "fecha": "2026-12-24",
+      "hora_utc": "1634",
+      "frp": "13.24",
+      "confianza": "n",
+      "satelite": "N21",
+      "fuente": "VIIRS_NOAA21_NRT"
+    },
+    {
+      "lat": -22.58257,
+      "lon": -57.29205,
+      "fecha": "2026-12-24",
+      "hora_utc": "1634",
+      "frp": "34.76",
+      "confianza": "h",
+      "satelite": "N21",
+      "fuente": "VIIRS_NOAA21_NRT"
+    },
+    {
+      "lat": -22.3886,
+      "lon": -55.82104,
+      "fecha": "2026-12-24",
+      "hora_utc": "1634",
+      "frp": "6.92",
+      "confianza": "n",
+      "satelite": "N21",
+      "fuente": "VIIRS_NOAA21_NRT"
+    },
+    {
+      "lat": -22.3878,
+      "lon": -55.81952,
+      "fecha": "2026-12-24",
+      "hora_utc": "1634",
+      "frp": "5.85",
       "confianza": "n",
       "satelite": "N21",
       "fuente": "VIIRS_NOAA21_NRT"
